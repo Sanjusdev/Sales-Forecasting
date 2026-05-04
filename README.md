@@ -1,4 +1,4 @@
-# Superstore Sales Time Series Forecasting (Beginner Friendly)
+# Superstore Sales Time Series Forecasting 
 
 This project demonstrates a complete, end-to-end time series forecasting workflow using the **Superstore Sales dataset** (Laiba Anwer Kaggle version structure).
 

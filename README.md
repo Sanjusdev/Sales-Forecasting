@@ -132,7 +132,7 @@ streamlit run app.py
 - statsmodels
 - streamlit
 
-## Notes for Beginners
+## Notes 
 
 - Monthly aggregation is used because it is easier to interpret and model.
 - Time-based split is important in forecasting (we should not randomly shuffle time data).
